@@ -5,6 +5,7 @@ color purple_700
 color teal_200
 drawable business_card
 drawable company_logo
+drawable ic_launcher_background
 id businessCardImage
 id companyLogo
 id instructionText

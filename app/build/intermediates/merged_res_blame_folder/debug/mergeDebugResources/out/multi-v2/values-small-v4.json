@@ -4,7 +4,7 @@
             "outputFile": "com.enigmasolutions.businesscard.app-mergeDebugResources-51:/values-small-v4/values-small-v4.xml",
             "map": [
                 {
-                    "source": "/home/nikolai/.gradle/caches/transforms-4/0e80f3865aef5a4b730194aeda45d4e6/transformed/material-1.12.0/res/values-small-v4/values-small-v4.xml",
+                    "source": "/home/nikolai/.gradle/caches/8.9/transforms/4961daeda59a6a75325f750e0c059a9d/transformed/material-1.12.0/res/values-small-v4/values-small-v4.xml",
                     "from": {
                         "startLines": "2,3,4,5",
                         "startColumns": "4,4,4,4",

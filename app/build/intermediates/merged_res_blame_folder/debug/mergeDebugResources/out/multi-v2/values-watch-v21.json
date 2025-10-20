@@ -4,7 +4,7 @@
             "outputFile": "com.enigmasolutions.businesscard.app-mergeDebugResources-51:/values-watch-v21/values-watch-v21.xml",
             "map": [
                 {
-                    "source": "/home/nikolai/.gradle/caches/transforms-4/036a994dd58a9fd58bee7f57786872f2/transformed/appcompat-1.7.0/res/values-watch-v21/values-watch-v21.xml",
+                    "source": "/home/nikolai/.gradle/caches/8.9/transforms/1234a0ee7d8af33dab722fd106518ee1/transformed/appcompat-1.7.0/res/values-watch-v21/values-watch-v21.xml",
                     "from": {
                         "startLines": "2,6,10",
                         "startColumns": "4,4,4",
