@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+                                                                   
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="16dp" android:tag="layout/activity_main_0" xmlns:android="http://schemas.android.com/apk/res/android">
+
+        <!-- Company logo -->
+        <ImageView
+            android:id="@+id/companyLogo"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/company_logo"
+            android:contentDescription="Company Logo"
+            android:layout_marginBottom="24dp"
+            android:scaleType="fitCenter"/>
+
+        <!-- QR code -->
+        <ImageView
+            android:id="@+id/qrCodeImage"
+            android:layout_width="300dp"
+            android:layout_height="300dp"
+            android:contentDescription="QR Code"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Business card image loaded via Coil -->
+        <ImageView
+            android:id="@+id/businessCardImage"
+            android:layout_width="300dp"
+            android:layout_height="180dp"
+            android:contentDescription="Business Card"
+            android:layout_marginBottom="16dp"
+            android:scaleType="fitCenter"/>
+
+        <!-- Instruction text -->
+        <TextView
+            android:id="@+id/instructionText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📲 Scan to save Enigma Solutions to your contacts"
+            android:textSize="16sp"
+            android:textAlignment="center"/>
+
+    </LinearLayout>
+         

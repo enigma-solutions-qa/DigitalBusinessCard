@@ -1,0 +1,20 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Heap dumps and logs
+*.hprof
+*.log
+
+# Built files
+*.apk
+*.ap_
+*.aab
+*.dex
